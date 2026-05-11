@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List</title>
+    
+       
+</head>
+<link rel="stylesheet" href="st_todo.css">
+<body>
+
+    <div class="container">
+        <h1>TODO LIST</h1>
+
+        <div class="top-bar">
+            <input type="text" id="taskInput" placeholder="What needs to be done?">
+            <button onclick="addTask()">Add Task</button>
+            <select id="filter" onchange="filterTasks()">
+                <option value="all">All</option>
+                <option value="completed">Completed</option>
+                <option value="pending">Pending</option>
+            </select>
+        </div>
+
+        <div id="taskList"></div>
+    </div>
+
+    <script src="s_todo.js"></script>
+        
+</body>
+
+</html>
